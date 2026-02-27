@@ -1,0 +1,60 @@
+clear
+clc
+
+ni = input("Introduceti nr de noduri: ");
+
+ok = 1;
+
+while ok == 1
+    if ni < 2
+        fprintf("Nr de noduri trebuie sa fie mai mare sau egal cu 2. \n");
+        ni = input("Introduceti nr de noduri: ");
+    else
+        ok = 0;
+    end
+end
+
+ok = 1;
+
+while ok == 1
+    xi = zeros(ni,1);
+    yi = zeros(ni,1);
+
+    fprintf("Introducetii perechile de valori pentru interpolare");
+
+    for i = 1:n1
+        fprintf("Perechea %g: \n", i);
+        fprintf("xi(%g) = ", i);
+        xi = input('');
+        fprintf("yi(%g) = ", i);
+        yi = input('');
+    end
+
+    ok = input("Doriti reluarea introducerii perechilor de valori?\nda = 1\nnu = 0");
+end
+
+xi =[-1 ; -0.96; -0.86; -0.79; 0.22; 0.5; 0.93];
+yi =[-1; -0.151; 0.894; 0.986; 0.895; 0.5; -0.306];
+
+heval = input("Introduceti pas de evaluare = ");
+
+xe = xi(1):heval:xi(ni);
+npev = length(xe);
+
+fprintf("Nr de puncte de evaluare = %g", npev);
+
+mg = input("Introduceti gragul polinomului de interpolare = ");
+
+ok = 1;
+
+while ok == 1
+    if 1 > mg || mg > ni-1
+        fprintf("Gradul polinomului trebuie sa fie mai mare sau egal cu 1 si mai mic sau egal cu nr de noduri minus unu. \n");
+        mg = input("Introduceti gragul polinomului de interpolare = ");
+    else
+        ok = 0;
+    end
+end
+
+for i = 1:npev
+    ye(i) = INTPL(ni,xi,yi,)

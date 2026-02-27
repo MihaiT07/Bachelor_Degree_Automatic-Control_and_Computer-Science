@@ -1,0 +1,222 @@
+********************************************************************************
+***                       Micro-Cap 12.2.0.5 (64 bit)                        ***
+***                                                                          ***
+***                                                                          ***
+***                      Transient Analysis of Schema_6                      ***
+***                           12/2/2024 9:33:37 PM                           ***
+********************************************************************************
+Limits
+======
+Maximum Run Time           1600n
+Output Start Time (tstart) 0
+Maximum Time Step          0
+Number of Points           51
+Temperature                Linear 27
+Retrace Runs               1
+Run Options                Normal
+State Variables            Zero
+Operating Point            On
+Operating Point Only       Off
+Auto Scale Ranges          On
+Accumulate Plots           Off
+Fixed Time Step            Off
+Periodic Steady State      Off
+Ignore Expression Errors   Off
+
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
+DC Operating Point Voltages
+===========================
+Node         Voltage  Node         Voltage  Node         Voltage 
+OUT         147.530m  2             5.000   IN            5.000  
+4             5.000  
+
+
+Operating Point for Devices of Type Mosfet NMOS
+===============================================
+Instance:                M2
+Using model:         2N6568
+
+Capacitance Terms:
+CBD                  2.147n
+CBS                  0.000 
+CGSOVL             370.190p
+CGDOVL             370.190p
+CGBOVL               0.000 
+CGS                  0.000 
+CGD                  0.000 
+CGB                  0.000 
+
+Conductance Terms:
+GM                 214.865m
+GDS                  5.365 
+GMBS                 0.000 
+
+Current Terms:
+ID                 524.949m
+
+Voltage Terms:
+VGS                  5.000 
+VDS                147.530m
+VBS                  0.000 
+VGB                  5.000 
+VGD                  4.852 
+VDB                147.530m
+VTH                  2.509 
+VDSAT                2.491 
+
+Power DC Terms:
+PD                  77.446m
+PS                   0.000 
+
+DC Pin Currents:
+Ig                   0.000 
+Id                 524.949m
+Is                -524.949m
+Ib                -105.684f
+
+Condition:
+State                   LIN
+
+Device Variables:
+m                    1.000 
+l                    0.000 
+w                    0.000 
+ad                   0.000 
+as                   0.000 
+pd                   0.000 
+ps                   0.000 
+nrd                  0.000 
+nrs                  0.000 
+nrb                  0.000 
+nrg                  0.000 
+vds                  0.000 
+vgs                  0.000 
+vbs                  0.000 
+
+
+
+Operating Point for Devices of Type Mosfet PMOS
+===============================================
+Instance:                M1
+Using model:         TP2502
+
+Capacitance Terms:
+CBD                  0.000 
+CBS                  0.000 
+CGSOVL             165.000p
+CGDOVL              19.032p
+CGBOVL               0.000 
+CGS                  0.000 
+CGD                 38.039p
+CGB                  0.000 
+
+Conductance Terms:
+GM                 346.639m
+GDS                  4.061m
+GMBS                 1.426m
+
+Current Terms:
+ID                 524.949m
+
+Voltage Terms:
+VGS               -147.530m
+VDS                  4.852 
+VBS                  4.852 
+VGB                 -5.000 
+VGD                 -5.000 
+VDB                  0.000 
+VTH                 -1.911 
+VDSAT               -2.745 
+
+Power DC Terms:
+PD                   2.547 
+PS                   0.000 
+
+DC Pin Currents:
+Ig                   0.000 
+Id                 524.949m
+Is                -524.949m
+Ib                   4.988p
+
+Condition:
+State                   HOT
+
+Device Variables:
+m                    1.000 
+l                    0.000 
+w                    0.000 
+ad                   0.000 
+as                   0.000 
+pd                   0.000 
+ps                   0.000 
+nrd                  0.000 
+nrs                  0.000 
+nrb                  0.000 
+nrg                  0.000 
+vds                  0.000 
+vgs                  0.000 
+vbs                  0.000 
+
+
+
+Operating Point for Devices of Type Resistor
+============================================
+Instance:                 R1
+V                    -0.888f
+Power DC Terms:
+PD                1.578E-032
+
+DC Pin Currents:
+Ir                   -0.018f
+
+Device Variables:
+tc1                   0.000 
+tc2                   0.000 
+
+
+
+Operating Point for Devices of Type Capacitor
+=============================================
+Instance:                 C1
+V                  -147.530m
+Power DC Terms:
+PS                    0.000 
+
+DC Pin Currents:
+Ic                    0.000 
+
+Device Variables:
+ic                    0.000 
+
+
+
+Operating Point for Devices of Type Pulse
+=========================================
+Instance:                 V1
+Using model:           PULSE
+V                     5.000 
+Power DC Terms:
+PG                    0.139f
+
+DC Pin Currents:
+ISource              -0.028f
+
+
+
+Operating Point for Devices of Type SPICE Source
+================================================
+Instance:                V2
+V                    5.000 
+Power DC Terms:
+PG                   2.625 
+
+DC Pin Currents:
+ISource           -524.949m
+
+

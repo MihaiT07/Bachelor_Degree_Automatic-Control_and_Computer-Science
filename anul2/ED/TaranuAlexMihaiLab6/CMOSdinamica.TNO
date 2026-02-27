@@ -1,0 +1,206 @@
+********************************************************************************
+***                       Micro-Cap 12.2.0.5 (64 bit)                        ***
+***                                                                          ***
+***                                                                          ***
+***                    Transient Analysis of CMOSdinamica                    ***
+***                           12/3/2024 8:00:27 PM                           ***
+********************************************************************************
+Limits
+======
+Maximum Run Time           10u
+Output Start Time (tstart) 0
+Maximum Time Step          0
+Number of Points           51
+Temperature                Linear 27
+Retrace Runs               1
+Run Options                Normal
+State Variables            Zero
+Operating Point            On
+Operating Point Only       Off
+Auto Scale Ranges          On
+Accumulate Plots           Off
+Fixed Time Step            Off
+Periodic Steady State      Off
+Ignore Expression Errors   On
+
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
+DC Operating Point Voltages
+===========================
+Node         Voltage  Node         Voltage  Node         Voltage 
+CLK           0.000   IN            0.000   3             5.000  
+OUT           5.000   5             2.495  
+
+
+Operating Point for Devices of Type Mosfet NMOS
+===============================================
+Instance:                M2             M3
+Using model:        VN2410L         VN0345
+
+Capacitance Terms:
+CBD                  0.000         19.709p
+CBS                  0.000          0.000 
+CGSOVL             103.250p       466.306p
+CGDOVL              11.304p        23.125p
+CGBOVL               0.000          0.000 
+CGS                  0.000          0.000 
+CGD                  0.000          0.000 
+CGB                 56.107p        91.577p
+
+Conductance Terms:
+GM               2.208E-047     8.696E-028
+GDS              2.472E-049     1.697E-030
+GMBS             2.350E-047     1.207E-027
+
+Current Terms:
+ID                   2.515p         2.505p
+
+Voltage Terms:
+VGS                 -2.495          0.000 
+VDS                  2.505          2.495 
+VBS                  0.000          0.000 
+VGB                 -2.495          0.000 
+VGD                 -5.000         -2.495 
+VDB                  2.505          2.495 
+VTH                  1.554          2.937 
+VDSAT               34.462m        38.153m
+
+Power DC Terms:
+PD                   6.298p         6.252p
+PS                   0.000          0.000 
+
+DC Pin Currents:
+Ig                   0.000          0.000 
+Id                   2.515p         2.505p
+Is                   0.000          0.000 
+Ib                  -2.515p        -2.505p
+
+Condition:
+State                  WEAK           WEAK
+
+Device Variables:
+m                    1.000          1.000 
+l                    0.000          0.000 
+w                    0.000          0.000 
+ad                   0.000          0.000 
+as                   0.000          0.000 
+pd                   0.000          0.000 
+ps                   0.000          0.000 
+nrd                  0.000          0.000 
+nrs                  0.000          0.000 
+nrb                  0.000          0.000 
+nrg                  0.000          0.000 
+vds                  0.000          0.000 
+vgs                  0.000          0.000 
+vbs                  0.000          0.000 
+
+
+
+Operating Point for Devices of Type Mosfet PMOS
+===============================================
+Instance:                M1
+Using model:         VP0109
+
+Capacitance Terms:
+CBD                  0.000 
+CBS                  0.000 
+CGSOVL             383.994f
+CGDOVL             234.954f
+CGBOVL               0.000 
+CGS                  3.528p
+CGD                  3.528p
+CGB                  0.000 
+
+Conductance Terms:
+GM                   1.122p
+GDS                219.166m
+GMBS               158.070f
+
+Current Terms:
+ID                   2.513p
+
+Voltage Terms:
+VGS                 -5.000 
+VDS                 23.157p
+VBS                 23.157p
+VGB                 -5.000 
+VGD                 -5.000 
+VDB                  0.000 
+VTH                 -2.837 
+VDSAT               -2.014 
+
+Power DC Terms:
+PD               5.823E-023
+PS                   0.000 
+
+DC Pin Currents:
+Ig                   0.000 
+Id                   2.513p
+Is                  -2.513p
+Ib               4.537E-023
+
+Condition:
+State                   LIN
+
+Device Variables:
+m                    1.000 
+l                    0.000 
+w                    0.000 
+ad                   0.000 
+as                   0.000 
+pd                   0.000 
+ps                   0.000 
+nrd                  0.000 
+nrs                  0.000 
+nrb                  0.000 
+nrg                  0.000 
+vds                  0.000 
+vgs                  0.000 
+vbs                  0.000 
+
+
+
+Operating Point for Devices of Type Capacitor
+=============================================
+Instance:                 C1
+V                     5.000 
+Power DC Terms:
+PS                    0.000 
+
+DC Pin Currents:
+Ic                    0.000 
+
+Device Variables:
+ic                    0.000 
+
+
+
+Operating Point for Devices of Type Pulse
+=========================================
+Instance:                 V1             V2
+Using model:             CLK          PULSE
+V                     0.000          0.000 
+Power DC Terms:
+PG                    0.000          0.000 
+
+DC Pin Currents:
+ISource               0.000          0.000 
+
+
+
+Operating Point for Devices of Type SPICE Source
+================================================
+Instance:                V3
+V                    5.000 
+Power DC Terms:
+PG                  12.555p
+
+DC Pin Currents:
+ISource             -2.511p
+
+

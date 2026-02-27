@@ -1,0 +1,158 @@
+********************************************************************************
+***                       Micro-Cap 12.2.0.5 (64 bit)                        ***
+***                                                                          ***
+***                                                                          ***
+***                  Transient Analysis of TRANZISTOR_NMOS                   ***
+***                           12/2/2024 7:04:24 PM                           ***
+********************************************************************************
+Limits
+======
+Maximum Run Time           700n
+Output Start Time (tstart) 0
+Maximum Time Step          0
+Number of Points           151
+Temperature                Linear 27
+Retrace Runs               1
+Run Options                Normal
+State Variables            Zero
+Operating Point            On
+Operating Point Only       Off
+Auto Scale Ranges          On
+Accumulate Plots           Off
+Fixed Time Step            Off
+Periodic Steady State      Off
+Ignore Expression Errors   Off
+
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
+DC Operating Point Voltages
+===========================
+Node         Voltage  Node         Voltage  Node         Voltage 
+VOUT        542.624m  2             5.000   3             5.000  
+4             5.000  
+
+
+Operating Point for Devices of Type Mosfet NMOS
+===============================================
+Instance:               M1
+Using model:        TN2501
+
+Capacitance Terms:
+CBD                 0.000 
+CBS                 0.000 
+CGSOVL            147.500p
+CGDOVL             18.712p
+CGBOVL              0.000 
+CGS                28.221p
+CGD                27.885p
+CGB                 0.000 
+
+Conductance Terms:
+GM                 86.009m
+GDS                 5.192 
+GMBS                9.994m
+
+Current Terms:
+ID                371.448m
+
+Voltage Terms:
+VGS                 5.000 
+VDS               542.624m
+VBS                 0.000 
+VGB                 5.000 
+VGD                 4.457 
+VDB               542.624m
+VTH               653.041m
+VDSAT               3.976 
+
+Power DC Terms:
+PD                201.557m
+PS                  0.000 
+
+DC Pin Currents:
+Ig                  0.000 
+Id                371.448m
+Is               -371.448m
+Ib               -138.993f
+
+Condition:
+State                  HOT
+
+Device Variables:
+m                   1.000 
+l                   0.000 
+w                   0.000 
+ad                  0.000 
+as                  0.000 
+pd                  0.000 
+ps                  0.000 
+nrd                 0.000 
+nrs                 0.000 
+nrb                 0.000 
+nrg                 0.000 
+vds                 0.000 
+vgs                 0.000 
+vbs                 0.000 
+
+
+
+Operating Point for Devices of Type Resistor
+============================================
+Instance:                R1            R2
+V                   -4.457         0.000 
+Power DC Terms:
+PD                   1.656         0.000 
+
+DC Pin Currents:
+Ir                -371.448m        0.000 
+
+Device Variables:
+tc1                  0.000         0.000 
+tc2                  0.000         0.000 
+
+
+
+Operating Point for Devices of Type Capacitor
+=============================================
+Instance:                C1
+V                 -542.624m
+Power DC Terms:
+PS                   0.000 
+
+DC Pin Currents:
+Ic                   0.000 
+
+Device Variables:
+ic                   0.000 
+
+
+
+Operating Point for Devices of Type Pulse
+=========================================
+Instance:                V3
+Using model:          PULSE
+V                    5.000 
+Power DC Terms:
+PG                   0.000 
+
+DC Pin Currents:
+ISource              0.000 
+
+
+
+Operating Point for Devices of Type SPICE Source
+================================================
+Instance:               V4
+V                   5.000 
+Power DC Terms:
+PG                  1.857 
+
+DC Pin Currents:
+ISource          -371.448m
+
+

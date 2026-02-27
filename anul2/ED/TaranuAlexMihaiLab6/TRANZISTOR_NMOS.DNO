@@ -1,0 +1,30 @@
+********************************************************************************
+***                       Micro-Cap 12.2.0.5 (64 bit)                        ***
+***                                                                          ***
+***                                                                          ***
+***                      DC Analysis of TRANZISTOR_NMOS                      ***
+***                           12/2/2024 6:23:55 PM                           ***
+********************************************************************************
+Limits
+======
+Variable 1 Method        Auto
+Variable 1 Name          V3
+Variable 1 Range         0,6,0.1
+Variable 2 Method        None
+Variable 2 Name          V1
+Variable 2 Range         3,8,1
+Temperature              Linear 27
+Number of Points         51
+Maximum Change %         5
+Run Options              Normal
+Auto Scale Ranges        On
+Accumulate Plots         Off
+Ignore Expression Errors Off
+
+
+*****************************************************
+***                Temperature=27                 ***
+*****************************************************
+
+Temperature=27
+
